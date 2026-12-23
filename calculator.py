@@ -1,5 +1,5 @@
 def add(a, b):
-    return round(a + b, 2)
+    return round(float(a) + float(b), 2)
 
 def subtract(a, b):
     return a - b
